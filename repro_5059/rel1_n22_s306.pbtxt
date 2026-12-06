@@ -1,0 +1,668 @@
+# [operations_research.sat.CpModelProto of 1377 bytes]
+variables {
+  name: "s0"
+  domain: 11
+  domain: 88
+}
+variables {
+  name: "s1"
+  domain: 7
+  domain: 88
+}
+variables {
+  name: "s2"
+  domain: 11
+  domain: 88
+}
+variables {
+  name: "s3"
+  domain: 3
+  domain: 88
+}
+variables {
+  name: "s4"
+  domain: 3
+  domain: 88
+}
+variables {
+  name: "s5"
+  domain: 10
+  domain: 88
+}
+variables {
+  name: "s6"
+  domain: 7
+  domain: 88
+}
+variables {
+  name: "s7"
+  domain: 4
+  domain: 88
+}
+variables {
+  name: "s8"
+  domain: 4
+  domain: 88
+}
+variables {
+  name: "s9"
+  domain: 3
+  domain: 88
+}
+variables {
+  name: "s10"
+  domain: 7
+  domain: 88
+}
+variables {
+  name: "s11"
+  domain: 5
+  domain: 88
+}
+variables {
+  name: "s12"
+  domain: 10
+  domain: 88
+}
+variables {
+  name: "s13"
+  domain: 3
+  domain: 88
+}
+variables {
+  name: "s14"
+  domain: 7
+  domain: 88
+}
+variables {
+  name: "s15"
+  domain: 9
+  domain: 88
+}
+variables {
+  name: "s16"
+  domain: 1
+  domain: 88
+}
+variables {
+  name: "s17"
+  domain: 10
+  domain: 88
+}
+variables {
+  name: "s18"
+  domain: 2
+  domain: 88
+}
+variables {
+  name: "s19"
+  domain: 3
+  domain: 88
+}
+variables {
+  name: "s20"
+  domain: 5
+  domain: 88
+}
+variables {
+  name: "s21"
+  domain: 4
+  domain: 88
+}
+constraints {
+  name: "i0"
+  interval {
+    start {
+      vars: 0
+      coeffs: 1
+    }
+    end {
+      vars: 0
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i1"
+  interval {
+    start {
+      vars: 1
+      coeffs: 1
+    }
+    end {
+      vars: 1
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i2"
+  interval {
+    start {
+      vars: 2
+      coeffs: 1
+    }
+    end {
+      vars: 2
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i3"
+  interval {
+    start {
+      vars: 3
+      coeffs: 1
+    }
+    end {
+      vars: 3
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i4"
+  interval {
+    start {
+      vars: 4
+      coeffs: 1
+    }
+    end {
+      vars: 4
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i5"
+  interval {
+    start {
+      vars: 5
+      coeffs: 1
+    }
+    end {
+      vars: 5
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i6"
+  interval {
+    start {
+      vars: 6
+      coeffs: 1
+    }
+    end {
+      vars: 6
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i7"
+  interval {
+    start {
+      vars: 7
+      coeffs: 1
+    }
+    end {
+      vars: 7
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i8"
+  interval {
+    start {
+      vars: 8
+      coeffs: 1
+    }
+    end {
+      vars: 8
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i9"
+  interval {
+    start {
+      vars: 9
+      coeffs: 1
+    }
+    end {
+      vars: 9
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i10"
+  interval {
+    start {
+      vars: 10
+      coeffs: 1
+    }
+    end {
+      vars: 10
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i11"
+  interval {
+    start {
+      vars: 11
+      coeffs: 1
+    }
+    end {
+      vars: 11
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i12"
+  interval {
+    start {
+      vars: 12
+      coeffs: 1
+    }
+    end {
+      vars: 12
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i13"
+  interval {
+    start {
+      vars: 13
+      coeffs: 1
+    }
+    end {
+      vars: 13
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i14"
+  interval {
+    start {
+      vars: 14
+      coeffs: 1
+    }
+    end {
+      vars: 14
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i15"
+  interval {
+    start {
+      vars: 15
+      coeffs: 1
+    }
+    end {
+      vars: 15
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i16"
+  interval {
+    start {
+      vars: 16
+      coeffs: 1
+    }
+    end {
+      vars: 16
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i17"
+  interval {
+    start {
+      vars: 17
+      coeffs: 1
+    }
+    end {
+      vars: 17
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i18"
+  interval {
+    start {
+      vars: 18
+      coeffs: 1
+    }
+    end {
+      vars: 18
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i19"
+  interval {
+    start {
+      vars: 19
+      coeffs: 1
+    }
+    end {
+      vars: 19
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i20"
+  interval {
+    start {
+      vars: 20
+      coeffs: 1
+    }
+    end {
+      vars: 20
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  name: "i21"
+  interval {
+    start {
+      vars: 21
+      coeffs: 1
+    }
+    end {
+      vars: 21
+      coeffs: 1
+      offset: 1
+    }
+    size {
+      offset: 1
+    }
+  }
+}
+constraints {
+  no_overlap {
+    intervals: 0
+    intervals: 1
+    intervals: 2
+    intervals: 3
+    intervals: 4
+    intervals: 5
+    intervals: 6
+    intervals: 7
+    intervals: 8
+    intervals: 9
+    intervals: 10
+    intervals: 11
+    intervals: 12
+    intervals: 13
+    intervals: 14
+    intervals: 15
+    intervals: 16
+    intervals: 17
+    intervals: 18
+    intervals: 19
+    intervals: 20
+    intervals: 21
+  }
+}
+constraints {
+  linear {
+    vars: 0
+    vars: 3
+    coeffs: -1
+    coeffs: 1
+    domain: 1
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 4
+    vars: 5
+    coeffs: -1
+    coeffs: 1
+    domain: 1
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 2
+    vars: 10
+    coeffs: -1
+    coeffs: 1
+    domain: 1
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 9
+    vars: 12
+    coeffs: -1
+    coeffs: 1
+    domain: 1
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 6
+    vars: 13
+    coeffs: -1
+    coeffs: 1
+    domain: 2
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 4
+    vars: 14
+    coeffs: -1
+    coeffs: 1
+    domain: 2
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 6
+    vars: 15
+    coeffs: -1
+    coeffs: 1
+    domain: 2
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 7
+    vars: 16
+    coeffs: -1
+    coeffs: 1
+    domain: 1
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 13
+    vars: 18
+    coeffs: -1
+    coeffs: 1
+    domain: 2
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 18
+    vars: 20
+    coeffs: -1
+    coeffs: 1
+    domain: 2
+    domain: 9223372036854775807
+  }
+}
+constraints {
+  linear {
+    vars: 13
+    vars: 21
+    coeffs: -1
+    coeffs: 1
+    domain: 1
+    domain: 9223372036854775807
+  }
+}
+objective {
+  vars: 0
+  vars: 1
+  vars: 2
+  vars: 3
+  vars: 4
+  vars: 5
+  vars: 6
+  vars: 7
+  vars: 8
+  vars: 9
+  vars: 10
+  vars: 11
+  vars: 12
+  vars: 13
+  vars: 14
+  vars: 15
+  vars: 16
+  vars: 17
+  vars: 18
+  vars: 19
+  vars: 20
+  vars: 21
+  scaling_factor: 1
+  coeffs: 3
+  coeffs: 6
+  coeffs: 1
+  coeffs: 8
+  coeffs: 8
+  coeffs: 9
+  coeffs: 1
+  coeffs: 6
+  coeffs: 4
+  coeffs: 4
+  coeffs: 6
+  coeffs: 5
+  coeffs: 9
+  coeffs: 9
+  coeffs: 7
+  coeffs: 6
+  coeffs: 9
+  coeffs: 6
+  coeffs: 6
+  coeffs: 8
+  coeffs: 9
+  coeffs: 2
+}
