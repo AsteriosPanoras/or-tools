@@ -2981,9 +2981,20 @@ bool LinearProgrammingConstraint::Propagate() {
   if (!AnalyzeLp()) return false;
 
   // Add new constraints to the LP and resolve?
-  const int max_cuts_rounds = trail_->CurrentDecisionLevel() == 0
-                                  ? parameters_.max_cut_rounds_at_level_zero()
-                                  : 1;
+  int max_cuts_rounds = trail_->CurrentDecisionLevel() == 0
+                            ? parameters_.max_cut_rounds_at_level_zero()
+                            : 1;
+  // At level zero, a round that still improves the LP bound noticeably is a
+  // sign that the cut loop has not converged yet (e.g. separating the
+  // Queyranne inequalities of a no_overlap on unit tasks needs many rounds
+  // before the bound stops moving). We allow extra rounds as long as the bound
+  // keeps improving, up to a hard cap. When the objective does not move
+  // (satisfaction problems), we stop exactly as before.
+  constexpr int kMaxAdaptiveRootCutRounds = 20;
+  constexpr double kMinRelativeImprovementForExtraRootRound = 1e-5;
+  constexpr int kRootCutRoundsPatience = 3;
+  int last_improving_round = 0;
+  const bool at_level_zero = trail_->CurrentDecisionLevel() == 0;
   int cuts_round = 0;
   while (simplex_.GetProblemStatus() == glop::ProblemStatus::OPTIMAL &&
          cuts_round < max_cuts_rounds) {
@@ -3077,6 +3088,22 @@ bool LinearProgrammingConstraint::Propagate() {
                 << simplex_.GetObjectiveValue()
                 << " diff: " << simplex_.GetObjectiveValue() - old_obj
                 << " level: " << trail_->CurrentDecisionLevel();
+        if (at_level_zero) {
+          const double improvement = simplex_.GetObjectiveValue() - old_obj;
+          if (improvement >= kMinRelativeImprovementForExtraRootRound *
+                                 std::max(1.0, std::abs(old_obj))) {
+            last_improving_round = cuts_round;
+          }
+          // Rounds that do not move the bound can be followed by rounds that
+          // do, so we keep a small patience once the bound has moved at least
+          // once during this call.
+          if (last_improving_round > 0 &&
+              cuts_round - last_improving_round < kRootCutRoundsPatience &&
+              cuts_round >= max_cuts_rounds &&
+              cuts_round < kMaxAdaptiveRootCutRounds) {
+            max_cuts_rounds = cuts_round + 1;
+          }
+        }
       }
     } else {
       if (trail_->CurrentDecisionLevel() == 0) {
